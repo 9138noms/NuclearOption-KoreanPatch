@@ -3,7 +3,7 @@
 ╚══════════════════════════════════════════════════╝
 
 ■ 요구사항
-  - Nuclear Option (Steam, Early Access 0.32.5+)
+  - Nuclear Option (Steam, Early Access 0.34)
   - BepInEx 5.x (https://github.com/BepInEx/BepInEx/releases)
 
 ■ 설치 방법
@@ -21,7 +21,8 @@
 
 ■ 포함된 파일
   - LocalizationPatch.dll  : 패치 플러그인
-  - ko.json                : 한국어 번역 데이터 (1427개 항목)
+  - ko.json                : 한국어 번역 데이터 (3,465개 항목)
+  - LocalizationPatchDropdown.dll : 인게임 언어 선택 드롭다운 (선택)
   - Pretendard-Regular.otf : 한글 표시용 폰트
 
 ■ 인게임 단축키
