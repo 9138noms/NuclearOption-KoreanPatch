@@ -1,12 +1,12 @@
 # Nuclear Option 한국어 패치 (Localization Patch)
 
-Nuclear Option 게임의 한국어 번역 모드입니다. BepInEx 플러그인으로 동작하며, UI·백과사전·힌트·툴팁 등 **3,465개 항목**을 번역합니다.
+Nuclear Option 게임의 한국어 번역 모드입니다. BepInEx 플러그인으로 동작하며, UI·백과사전·힌트·툴팁 등 **4,600여 개 항목**을 번역합니다.
 
-> **게임 버전 0.34 대응 완료** — 0.34에서 추가·변경된 문자열 623개를 반영했습니다.
+> **게임 버전 0.35 대응** — 새 기체·무기·미션을 포함해 1,202개를 추가하고 기존 번역 311개를 고쳤습니다.
 
 ## 요구사항
 
-- [Nuclear Option](https://store.steampowered.com/app/2230590/Nuclear_Option/) (Steam, Early Access 0.34)
+- [Nuclear Option](https://store.steampowered.com/app/2230590/Nuclear_Option/) (Steam, Early Access 0.35)
 - [BepInEx 5.x](https://github.com/BepInEx/BepInEx/releases)
 
 ## 설치 방법
@@ -32,16 +32,15 @@ Nuclear Option 게임의 한국어 번역 모드입니다. BepInEx 플러그인�
 
 | 파일 | 설명 |
 |------|------|
-| `LocalizationPatch.dll` | 패치 플러그인 (v3.5.0) |
-| `LocalizationPatchDropdown.dll` | 인게임 언어 선택 드롭다운 (선택) |
-| `ko.json` | 한국어 번역 데이터 (3,465개 항목) |
+| `LocalizationPatch.dll` | 패치 플러그인 (v4.1.0) |
+| `ko.json` | 한국어 번역 데이터 (4,600여 개 항목) |
 | `Pretendard-Regular.otf` | 한글 표시용 폰트 |
 
 ## 인게임 단축키
 
 | 키 | 기능 |
 |----|------|
-| `F10` | 디버그 오버레이 표시/숨기기 |
+| `F10` | 상태 창 표시/숨기기 (번역 켜기·끄기, 다시 불러오기) |
 | `Ctrl+F10` | 번역 데이터 다시 불러오기 (핫 리로드) |
 | `Ctrl+F11` | 게임 문자열 추출 (번역 작업용) |
 
@@ -49,7 +48,8 @@ Nuclear Option 게임의 한국어 번역 모드입니다. BepInEx 플러그인�
 
 - **제식번호는 영어 유지, 코드네임은 음차합니다.** `A-19 Brawler` → `A-19 브롤러`, `VT-7 Vagrant` → `VT-7 베이그런트`
 - 세력 약칭 `PALA`·`BDF`는 그대로 두고, 세력·지명은 음차합니다. `Boscali` → `보스칼리`
-- 실제 하드웨어 제품명(`TrackIR`, `Thrustmaster …`)과 워크샵 콘텐츠는 번역하지 않습니다.
+- 지형 경고 `PULL UP`은 영어로 둡니다.
+- 실제 하드웨어 제품명(`TrackIR`, `Thrustmaster …`)과 창작마당 콘텐츠는 번역하지 않습니다.
 
 ## 설정
 
@@ -58,7 +58,6 @@ Nuclear Option 게임의 한국어 번역 모드입니다. BepInEx 플러그인�
 | 항목 | 기본값 | 설명 |
 |---|---|---|
 | `Language` | `auto` | 언어 코드 직접 지정 가능 (`ko` 등) |
-| `ScanInterval` | `0.3` | 화면 텍스트 스캔 주기(초). 성능이 부담되면 올리세요 |
 
 ## 다른 언어
 
